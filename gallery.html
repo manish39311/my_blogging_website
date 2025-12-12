@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse our gallery of inspiring images showcasing the creative possibilities with Blogify.">
+    <title>Gallery - Blogify</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header role="banner">
+        <div class="header-container">
+            <a href="index.html" class="logo" aria-label="Blogify Home">Blogify</a>
+            
+            <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                ☰
+            </button>
+            
+            <nav role="navigation" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="gallery.html" class="active" aria-current="page">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main role="main">
+        <section class="section">
+            <div class="container">
+                <h1 class="text-center">Media Gallery</h1>
+                <p class="text-center" style="max-width: 700px; margin: 0 auto 2rem;">
+                    Explore inspiring visuals from our community of writers and creators. Click any image to view it in full size.
+                </p>
+
+                <div class="gallery-grid" role="list">
+                    <div class="gallery-item" role="listitem" tabindex="0" aria-label="Creative writing workspace with laptop and books">
+                        <img src="images/creative_writing_workspace.png" alt="Cozy creative writing workspace with laptop, notebook, and bookshelf">
+                        <div class="gallery-overlay">
+                            <p><strong>Creative Workspace</strong><br>A cozy corner for inspiration</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" role="listitem" tabindex="0" aria-label="Modern desk setup for content creation">
+                        <img src="images/blog_content_creation_desk.png" alt="Modern desk setup with computer showing blog layout and natural lighting">
+                        <div class="gallery-overlay">
+                            <p><strong>Content Creation</strong><br>Where ideas come to life</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" role="listitem" tabindex="0" aria-label="Technology and communication abstract art">
+                        <img src="images/technology_communication_abstract_art.png" alt="Abstract digital art representing network and communication">
+                        <div class="gallery-overlay">
+                            <p><strong>Digital Connection</strong><br>Sharing ideas worldwide</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" role="listitem" tabindex="0" aria-label="Mountain landscape at sunset">
+                        <img src="images/mountain_sunset_landscape.png" alt="Dramatic mountain landscape with golden sunset and colorful sky">
+                        <div class="gallery-overlay">
+                            <p><strong>Natural Beauty</strong><br>Finding inspiration in nature</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" role="listitem" tabindex="0" aria-label="Urban cityscape at blue hour">
+                        <img src="images/urban_cityscape_blue_hour.png" alt="Urban cityscape at dusk with city lights beginning to glow">
+                        <div class="gallery-overlay">
+                            <p><strong>Urban Inspiration</strong><br>Stories from the city</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" role="listitem" tabindex="0" aria-label="Professional blogging workspace">
+                        <img src="images/hero_workspace_blogging_image.png" alt="Clean workspace with laptop, notebook, and coffee cup from top view">
+                        <div class="gallery-overlay">
+                            <p><strong>Organized Productivity</strong><br>A writer's daily routine</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="background-color: var(--bg-white);" aria-labelledby="media-info">
+            <div class="container">
+                <h2 id="media-info" class="text-center">Rich Media Support</h2>
+                <p class="text-center" style="max-width: 700px; margin: 0 auto 2rem;">
+                    Blogify supports various media types to enhance your storytelling
+                </p>
+
+                <div class="grid grid-3">
+                    <article class="card text-center">
+                        <div class="feature-icon">I</div>
+                        <h3>Images</h3>
+                        <p>Upload high-quality images with automatic optimization for fast loading without compromising visual quality.</p>
+                    </article>
+
+                    <article class="card text-center">
+                        <div class="feature-icon">V</div>
+                        <h3>Videos</h3>
+                        <p>Embed videos from YouTube, Vimeo, or upload directly. Full responsive video player support.</p>
+                    </article>
+
+                    <article class="card text-center">
+                        <div class="feature-icon">A</div>
+                        <h3>Audio</h3>
+                        <p>Share podcasts, music, or audio recordings with our built-in audio player for seamless listening.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>About Blogify</h4>
+                    <p style="color: rgba(255, 255, 255, 0.8);">
+                        Your trusted platform for personal blogging and article publishing. Empowering writers to share their stories since 2025.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook" title="Facebook">f</a>
+                        <a href="#" class="social-icon" aria-label="Twitter" title="Twitter">X</a>
+                        <a href="#" class="social-icon" aria-label="Instagram" title="Instagram">IG</a>
+                        <a href="#" class="social-icon" aria-label="LinkedIn" title="LinkedIn">in</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="features.html">Features</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>Email: <a href="mailto:hello@blogify.com">hello@blogify.com</a></li>
+                        <li>Phone: +1 (555) 123-4567</li>
+                        <li>Address: 123 Writer's Lane<br>Creative City, CC 12345</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Blogify. All rights reserved. | Designed for writers, by writers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for fullscreen image view -->
+    <div id="imageModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <span class="modal-close" aria-label="Close modal">&times;</span>
+        <div class="modal-content">
+            <img id="modalImage" src="" alt="" role="img">
+        </div>
+    </div>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const nav = document.querySelector('nav ul');
+        
+        menuToggle.addEventListener('click', function() {
+            nav.classList.toggle('show');
+            const expanded = this.getAttribute('aria-expanded') === 'true';
+            this.setAttribute('aria-expanded', !expanded);
+        });
+    </script>
+    <script src="scripts/gallery.js"></script>
+</body>
+</html>

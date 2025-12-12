@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Blogify - Get in touch with our team for support, inquiries, or feedback about our blogging platform.">
+    <title>Contact Us - Blogify</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header role="banner">
+        <div class="header-container">
+            <a href="index.html" class="logo" aria-label="Blogify Home">Blogify</a>
+            
+            <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                ☰
+            </button>
+            
+            <nav role="navigation" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main role="main">
+        <section class="section">
+            <div class="container">
+                <h1 class="text-center">Get In Touch</h1>
+                <p class="text-center" style="max-width: 700px; margin: 0 auto 3rem;">
+                    Have questions about Blogify? Want to share feedback or need support? We'd love to hear from you. Fill out the form below and we'll get back to you as soon as possible.
+                </p>
+
+                <div class="grid grid-2">
+                    <!-- Contact Form -->
+                    <div>
+                        <div id="success-message" class="success-message" role="alert" aria-live="polite">
+                            <strong>Success!</strong> Your message has been sent successfully. We'll get back to you soon!
+                        </div>
+
+                        <form id="contact-form" novalidate aria-labelledby="form-heading">
+                            <h2 id="form-heading" class="mb-3">Send Us a Message</h2>
+                            
+                            <div class="form-group">
+                                <label for="name">Full Name <span style="color: var(--error-color);">*</span></label>
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    name="name" 
+                                    required 
+                                    aria-required="true"
+                                    aria-describedby="name-error"
+                                    minlength="2"
+                                    maxlength="50"
+                                    placeholder="Enter your full name">
+                                <span id="name-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address <span style="color: var(--error-color);">*</span></label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    required 
+                                    aria-required="true"
+                                    aria-describedby="email-error"
+                                    placeholder="your.email@example.com">
+                                <span id="email-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input 
+                                    type="tel" 
+                                    id="phone" 
+                                    name="phone"
+                                    aria-describedby="phone-error"
+                                    pattern="[0-9\-\+\(\)\s]+"
+                                    placeholder="+1 (555) 123-4567">
+                                <span id="phone-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject <span style="color: var(--error-color);">*</span></label>
+                                <input 
+                                    type="text" 
+                                    id="subject" 
+                                    name="subject" 
+                                    required 
+                                    aria-required="true"
+                                    aria-describedby="subject-error"
+                                    minlength="5"
+                                    maxlength="100"
+                                    placeholder="What is this about?">
+                                <span id="subject-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message <span style="color: var(--error-color);">*</span></label>
+                                <textarea 
+                                    id="message" 
+                                    name="message" 
+                                    rows="6" 
+                                    required 
+                                    aria-required="true"
+                                    aria-describedby="message-error"
+                                    minlength="10"
+                                    maxlength="1000"
+                                    placeholder="Tell us more about your inquiry..."></textarea>
+                                <span id="message-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div>
+                        <article class="card">
+                            <h2>Contact Information</h2>
+                            <p>You can also reach us through the following channels:</p>
+                            
+                            <div class="mt-3">
+                                <h3 style="font-size: 1.125rem; margin-bottom: 0.5rem;">Email</h3>
+                                <p><a href="mailto:hello@blogify.com">hello@blogify.com</a></p>
+                                <p><a href="mailto:support@blogify.com">support@blogify.com</a></p>
+                            </div>
+
+                            <div class="mt-3">
+                                <h3 style="font-size: 1.125rem; margin-bottom: 0.5rem;">Phone</h3>
+                                <p>General: <a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+                                <p>Support: <a href="tel:+15551234568">+1 (555) 123-4568</a></p>
+                            </div>
+
+                            <div class="mt-3">
+                                <h3 style="font-size: 1.125rem; margin-bottom: 0.5rem;">Address</h3>
+                                <p>123 Writer's Lane<br>
+                                Creative City, CC 12345<br>
+                                United States</p>
+                            </div>
+
+                            <div class="mt-3">
+                                <h3 style="font-size: 1.125rem; margin-bottom: 0.5rem;">Social Media</h3>
+                                <div class="social-links">
+                                    <a href="#" class="social-icon" aria-label="Facebook" title="Visit us on Facebook">f</a>
+                                    <a href="#" class="social-icon" aria-label="Twitter" title="Follow us on Twitter">X</a>
+                                    <a href="#" class="social-icon" aria-label="Instagram" title="Follow us on Instagram">IG</a>
+                                    <a href="#" class="social-icon" aria-label="LinkedIn" title="Connect on LinkedIn">in</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="card mt-3">
+                            <h3>Office Hours</h3>
+                            <p><strong>Monday - Friday:</strong> 9:00 AM - 6:00 PM EST</p>
+                            <p><strong>Saturday:</strong> 10:00 AM - 4:00 PM EST</p>
+                            <p><strong>Sunday:</strong> Closed</p>
+                            <p class="mt-2" style="font-size: 0.875rem;">We typically respond to inquiries within 24 hours during business days.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>About Blogify</h4>
+                    <p style="color: rgba(255, 255, 255, 0.8);">
+                        Your trusted platform for personal blogging and article publishing. Empowering writers to share their stories since 2025.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook" title="Facebook">f</a>
+                        <a href="#" class="social-icon" aria-label="Twitter" title="Twitter">X</a>
+                        <a href="#" class="social-icon" aria-label="Instagram" title="Instagram">IG</a>
+                        <a href="#" class="social-icon" aria-label="LinkedIn" title="LinkedIn">in</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="features.html">Features</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>Email: <a href="mailto:hello@blogify.com">hello@blogify.com</a></li>
+                        <li>Phone: +1 (555) 123-4567</li>
+                        <li>Address: 123 Writer's Lane<br>Creative City, CC 12345</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Blogify. All rights reserved. | Designed for writers, by writers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const nav = document.querySelector('nav ul');
+        
+        menuToggle.addEventListener('click', function() {
+            nav.classList.toggle('show');
+            const expanded = this.getAttribute('aria-expanded') === 'true';
+            this.setAttribute('aria-expanded', !expanded);
+        });
+    </script>
+    <script src="scripts/form-validation.js"></script>
+</body>
+</html>
